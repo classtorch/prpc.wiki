@@ -1,5 +1,3 @@
-prpc线路图
-
 
 ## 已完成功能
 - [X] 通过 [protoc-gen-go-prpc](https://github.com/classtorch/prpc/blob/master/cmd/protoc-gen-go-prpc/README.md) 工具生成在protobuf中定义http和grpc调用代码
